@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Leaderboard | Tixora</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='360 360 880 880'%3E%3Cg%3E%3Crect x='380' y='380' width='240' height='240' rx='60' fill='%2310b5a1'/%3E%3Crect x='680' y='380' width='240' height='240' rx='60' fill='%2310b5a1'/%3E%3Crect x='980' y='380' width='240' height='240' rx='60' fill='%2310b5a1'/%3E%3Crect x='380' y='680' width='240' height='240' rx='60' fill='%23bfede5'/%3E%3Crect x='680' y='680' width='240' height='240' rx='60' fill='%2310b5a1'/%3E%3Crect x='980' y='680' width='240' height='240' rx='60' fill='%23bfede5'/%3E%3Crect x='380' y='980' width='240' height='240' rx='60' fill='%23bfede5'/%3E%3Crect x='680' y='980' width='240' height='240' rx='60' fill='%23ff8a3d'/%3E%3Crect x='980' y='980' width='240' height='240' rx='60' fill='%23bfede5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+
+<div class="wrap">
+  <header>
+    <div class="logo-big">
+      <svg viewBox="360 360 880 880" xmlns="http://www.w3.org/2000/svg" aria-label="Tixora logo">
+        <rect x="380" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+        <rect x="680" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+        <rect x="980" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+        <rect x="380" y="680" width="240" height="240" rx="60" fill="#bfede5"/>
+        <rect x="680" y="680" width="240" height="240" rx="60" fill="#10b5a1"/>
+        <rect x="980" y="680" width="240" height="240" rx="60" fill="#bfede5"/>
+        <rect x="380" y="980" width="240" height="240" rx="60" fill="#bfede5"/>
+        <rect x="680" y="980" width="240" height="240" rx="60" fill="#ff8a3d"/>
+        <rect x="980" y="980" width="240" height="240" rx="60" fill="#bfede5"/>
+      </svg>
+    </div>
+    <div class="brand">A product of <b>Tixora</b></div>
+    <h1>Registration <span>Leaderboard</span></h1>
+    <p class="sub">Coordinators climb as registrations grow. Hit your maximum target to win!</p>
+  </header>
+
+  <div id="banner"></div>
+
+  <div class="stats">
+    <div class="stat"><div class="num" id="total">0</div><div class="lbl">Total Registrations</div></div>
+    <div class="stat"><div class="num" id="target">0</div><div class="lbl">Target To Win</div></div>
+    <div class="stat"><div class="num" id="leader">-</div><div class="lbl">Current Leader</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Registration Graph</h2>
+      <div class="chart" id="chart"><div class="target-line"><span id="tlabel"></span></div></div>
+      <div class="names" id="names"></div>
+    </div>
+    <div class="panel">
+      <h2>Leaderboard</h2>
+      <ul class="list" id="list"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <span class="logo-sm"><svg viewBox="360 360 880 880" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="380" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+      <rect x="680" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+      <rect x="980" y="380" width="240" height="240" rx="60" fill="#10b5a1"/>
+      <rect x="380" y="680" width="240" height="240" rx="60" fill="#bfede5"/>
+      <rect x="680" y="680" width="240" height="240" rx="60" fill="#10b5a1"/>
+      <rect x="980" y="680" width="240" height="240" rx="60" fill="#bfede5"/>
+      <rect x="380" y="980" width="240" height="240" rx="60" fill="#bfede5"/>
+      <rect x="680" y="980" width="240" height="240" rx="60" fill="#ff8a3d"/>
+      <rect x="980" y="980" width="240" height="240" rx="60" fill="#bfede5"/>
+    </svg></span>Powered by <b>Tixora</b> &middot; Event Registration Made Simple
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
