@@ -15,7 +15,7 @@ const volunteers = [
   { name: "Jomol JS", registrations: 0 },
   { name: "Ayona Rajan", registrations: 0 },
   { name: "Aayisha Noushad", registrations: 0 },
-  { name: "Niranjan", registrations: 0 },
+  { name: "Niranjan", registrations: 1 },
   { name: "Sneha Ann Shaji ", registrations: 0 }
 ];
 /* ================= END OF EDIT AREA ================================== */
