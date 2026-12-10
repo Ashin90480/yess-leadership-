@@ -13,7 +13,7 @@ const volunteers = [
   { name: "Ashwin", registrations: 0 },
   { name: "Devika Krishnan RS", registrations: 0 },
   { name: "Jomol JS", registrations: 0 },
-  { name: "Ayona Rajan", registrations: 1 },
+  { name: "Ayona Rajan", registrations: 2 },
   { name: "Aayisha Noushad", registrations: 2 },
   { name: "Niranjan", registrations: 1 },
   { name: "Sneha Ann Shaji ", registrations: 0 }
