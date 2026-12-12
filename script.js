@@ -12,10 +12,10 @@ const TARGET = 100;
 const volunteers = [
   { name: "Ashwin", registrations: 0 },
   { name: "Devika Krishnan RS", registrations: 0 },
-  { name: "Jomol JS", registrations: 0 },
+  { name: "Jomol JS", registrations: 1 },
   { name: "Ayona Rajan", registrations: 5 },
   { name: "Aayisha Noushad", registrations: 2 },
-  { name: "Niranjan", registrations: 2 },
+  { name: "Niranjan", registrations: 3 },
   { name: "Sneha Ann Shaji ", registrations: 0 }
 ];
 /* ================= END OF EDIT AREA ================================== */
