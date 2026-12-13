@@ -12,7 +12,7 @@ const TARGET = 100;
 const volunteers = [
   { name: "Ashwin", registrations: 0 },
   { name: "Devika Krishnan RS", registrations: 0 },
-  { name: "Jomol JS", registrations: 2 },
+  { name: "Jomol JS", registrations: 3 },
   { name: "Ayona Rajan", registrations: 6 },
   { name: "Aayisha Noushad", registrations: 2 },
   { name: "Niranjan", registrations: 3 },
